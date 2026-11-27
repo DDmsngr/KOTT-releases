@@ -1,7 +1,7 @@
 {
-  "versionCode": 272,
-  "versionName": "1.7.1",
-  "apkUrl": "https://github.com/DDmsngr/KOTT-releases/releases/download/v1.7.1-build272/app-release.apk",
-  "sha256": "a24946597e212a4c87a81f2a8149bba6eb5c9412a51ca00e012f3288882a6c94",
-  "notes": "Версия 1.7.1, сборка 272"
+  "versionCode": 275,
+  "versionName": "1.7.2",
+  "apkUrl": "https://github.com/DDmsngr/KOTT-releases/releases/download/v1.7.2-build275/app-release.apk",
+  "sha256": "6c4cb97c0a1bf317462ddcbc9893fab8221fb458a15e7cc808e49a10c3faa4ac",
+  "notes": "Версия 1.7.2, сборка 275"
 }
